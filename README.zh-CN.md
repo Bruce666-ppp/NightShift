@@ -1,10 +1,10 @@
+[产品官网](https://bruce666-ppp.github.io/NightShift/) · [独立版 EXE](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift.exe) · [便携版 ZIP](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift-Portable.zip) · [安装版](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift-Setup.exe) · [SHA-256](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/SHA256SUMS.txt)
+
 <img src="brand/nightshift-logo.svg" alt="NightShift" width="78">
 
 # NightShift
 
 **Schedule AI. Sleep better.** · Windows 10 / 11 · v0.3.0 · [English](README.md)
-
-[产品官网](https://bruce666-ppp.github.io/NightShift/?lang=zh) · [独立版 EXE](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift.exe) · [便携版 ZIP](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift-Portable.zip) · [安装版](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift-Setup.exe) · [SHA-256](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/SHA256SUMS.txt)
 
 NightShift 可以在指定时间，向已绑定的 ChatGPT、Codex 等窗口尝试粘贴提示词，并按需按下回车。最初做它，是因为 AI 辅助开发碰到用量上限后，常常需要熬夜等额度恢复才能继续。现在可以提前安排下一条提示词。服务商的额度、权限和审批规则仍然生效。
 

@@ -1,10 +1,10 @@
+[Product website](https://bruce666-ppp.github.io/NightShift/) · [Download EXE](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift.exe) · [Portable ZIP](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift-Portable.zip) · [Setup](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift-Setup.exe) · [SHA-256](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/SHA256SUMS.txt)
+
 <img src="brand/nightshift-logo.svg" alt="NightShift" width="78">
 
 # NightShift
 
 **Schedule AI. Sleep better.** · Windows 10 / 11 · v0.3.0 · [简体中文](README.zh-CN.md)
-
-[Product website](https://bruce666-ppp.github.io/NightShift/?lang=en) · [Download EXE](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift.exe) · [Portable ZIP](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift-Portable.zip) · [Setup](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift-Setup.exe) · [SHA-256](https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/SHA256SUMS.txt)
 
 NightShift schedules clipboard paste and optional Enter in dedicated ChatGPT, Codex or other compatible windows. It began with a simple frustration. Resuming AI-assisted development when a usage allowance renewed meant staying up late. Now you can prepare the next prompt in advance. The provider's limits and approvals still apply.
 
