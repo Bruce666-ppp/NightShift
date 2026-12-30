@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NightShift — Schedule AI. Sleep better.</title>
+<meta name="description" content="Schedule prompts for ChatGPT, Codex and other desktop apps on Windows. Local tasks, optional Enter, no API key.">
+<meta name="theme-color" content="#0b1021">
+<link rel="icon" href="assets/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="style.css"><script src="site.js" defer></script>
+</head><body id="top">
+<header><nav class="wrap"><a href="#top" class="wordmark"><img src="assets/nightshift-logo.svg" alt="" width="38" height="38">NightShift</a>
+<div class="navlinks"><a href="#features" data-zh="功能">Features</a><a href="#how" data-zh="使用流程">How it works</a><a href="#faq" data-zh="常见问题">FAQ</a></div>
+<button id="language" data-zh="English">简体中文</button><a href="#download" class="small" data-zh="下载 ↓">Download ↓</a></nav></header>
+<main>
+<section class="hero">
+<svg class="sky" viewBox="0 0 1440 780" fill="none" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="orbit"><stop stop-color="#6366F1" stop-opacity=".07"/><stop offset=".3" stop-color="#A5B4FC" stop-opacity=".31"/><stop offset=".72" stop-color="#6366F1" stop-opacity=".06"/><stop offset="1" stop-color="#A5B4FC" stop-opacity=".25"/></linearGradient>
+<path id="star" d="M0-8Q1-1 7 0Q1 1 0 8Q-1 1-7 0Q-1-1 0-8Z"/></defs>
+<g stroke="url(#orbit)"><ellipse cx="690" cy="612" rx="813" ry="424" transform="rotate(-13 690 612)"/><ellipse cx="758" cy="677" rx="938" ry="433" transform="rotate(17 758 677)"/><ellipse cx="710" cy="678" rx="839" ry="369" transform="rotate(-13 710 678)"/></g>
+<g fill="#FACC69"><use href="#star" x="244" y="153"/><use href="#star" x="1234" y="358"/><circle r="3.2" cx="1107" cy="103"/></g>
+<g fill="#A5B4FC"><use href="#star" x="1170" y="197"/><use href="#star" x="351" y="299"/><circle r="2.6" cx="368" cy="73"/><circle r="2" cx="80" cy="260"/><circle r="1.8" cx="1283" cy="111"/><circle r="2" cx="192" cy="385"/></g>
+</svg>
+<div class="wrap intro">
+<a href="#download" class="badge"><i></i><span data-zh="NightShift 0.3.0 现已推出">NightShift 0.3.0 is here</span> ↗</a>
+<h1><span data-zh="定时交给 AI，">Schedule AI.</span> <em data-zh="安心睡个好觉。">Sleep better.</em></h1>
+<p data-zh="写好提示词，选定 ChatGPT 或 Codex 窗口。NightShift 会在约定时间尝试粘贴，也可以帮你按下回车。">Write a prompt and pick a ChatGPT or Codex window. NightShift pastes it at the time you choose, with an optional press of Enter.</p>
+<div class="buttons"><a class="primary" data-file="NightShift.exe" href="https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift.exe"><svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M0 0H8V8H0ZM10 0H18V8H10ZM0 10H8V18H0ZM10 10H18V18H10Z"/></svg><span data-zh="下载 Windows 版">Download for Windows</span></a>
+<a class="secondary" href="https://github.com/Bruce666-ppp/NightShift" data-zh="在 GitHub 查看 ↗">View on GitHub ↗</a></div>
+<small data-zh="Windows 10 / 11　·　任务保存在本机　·　无需 API 密钥">Windows 10 / 11　·　Local storage　·　No API key</small>
+<figure><a id="screenLink" href="assets/nightshift-en.png"><img id="screen" src="assets/nightshift-en.png" width="2048" height="1420" alt="NightShift task editor and scheduling queue"></a>
+<figcaption data-zh="Windows 实际界面，使用示例任务。点击查看大图。">Windows app with sample tasks. Select to enlarge.</figcaption></figure>
+</div></section>
+<section id="features" class="wrap block"><div class="eyebrow" data-zh="功能">FEATURES</div>
+<h2 data-zh="让每个窗口各有安排。">Give each window its own schedule.</h2><div id="cards"></div></section>
+<section id="how" class="wrap block split"><div><div class="eyebrow" data-zh="使用流程">HOW IT WORKS</div><h2 data-zh="睡前设好，醒来核对。">Set it tonight.<br>Check it tomorrow.</h2><p data-zh="先用无敏感信息的短句测试，仅粘贴、不提交。电脑必须保持唤醒、解锁。">Try a harmless prompt with Enter off first. Leave the computer awake and unlocked.</p></div><ol id="steps"></ol></section>
+<section id="download" class="wrap block"><div class="download"><div>
+<img src="assets/nightshift-logo.svg" width="64" height="64" alt=""><div class="eyebrow" data-zh="稳定版  ·  v0.3.0">STABLE  ·  v0.3.0</div>
+<h2 data-zh="下载 NightShift">Get NightShift</h2>
+<p data-zh="Windows 10 / 11，.NET Framework 4.6.2 或更新版本。独立版可直接双击；便携包请先解压。安装版支持创建桌面快捷方式。">Windows 10 / 11 with .NET Framework 4.6.2 or later. Open the EXE, extract the ZIP first, or use Setup for a desktop shortcut.</p>
+<p class="note" data-zh="程序未签名。下载后可核对 SHA-256。运行时请保持窗口和输入框不变。">Unsigned build. Compare SHA-256 before opening. Keep the target conversation and input unchanged.</p></div>
+<div class="downloads">
+<a class="primary" data-file="NightShift.exe" href="https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift.exe" data-zh="独立版 EXE ↓">Standalone EXE ↓</a>
+<a class="secondary" data-file="NightShift-Portable.zip" href="https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift-Portable.zip" data-zh="便携版 ZIP ↓">Portable ZIP ↓</a>
+<a class="secondary" data-file="NightShift-Setup.exe" href="https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/NightShift-Setup.exe" data-zh="安装版 EXE ↓">Setup EXE ↓</a>
+<div class="meta"><a data-file="SHA256SUMS.txt" href="https://github.com/Bruce666-ppp/NightShift/releases/download/v0.3.0/SHA256SUMS.txt">SHA-256</a> · <a href="https://github.com/Bruce666-ppp/NightShift/releases/tag/v0.3.0" data-zh="版本说明 ↗">Release notes ↗</a></div>
+</div></div></section>
+<section id="faq" class="wrap block split"><div><div class="eyebrow">FAQ</div><h2 data-zh="常见问题">Before you<br>step away.</h2></div><div id="questions"></div></section>
+</main>
+<footer><div class="wrap"><a class="wordmark" href="#top"><img src="assets/nightshift-logo.svg" width="32" height="32" alt="">NightShift</a><span>v0.3.0</span>
+<a href="https://github.com/Bruce666-ppp/NightShift">GitHub ↗</a><a href="https://github.com/Bruce666-ppp/NightShift/releases">Releases</a>
+<a href="https://github.com/Bruce666-ppp/NightShift/blob/main/docs/Guide.md" data-zh="使用指南">User guide</a><a href="https://github.com/Bruce666-ppp/NightShift/blob/main/LICENSE" data-zh="MIT 许可">MIT License</a></div></footer>
+</body></html>
